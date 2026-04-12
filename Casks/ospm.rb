@@ -7,8 +7,6 @@ cask "ospm" do
   desc "A secure CLI tool for managing NVIDIA OpenShell sandbox policies (Alpha)"
   homepage "https://github.com/openshell-policy-manager/core"
 
-  license "MIT"
-
   binary "ospm"
 
   caveats <<~EOS
